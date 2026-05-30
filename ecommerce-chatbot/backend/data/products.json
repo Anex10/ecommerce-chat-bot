@@ -1,0 +1,31 @@
+[
+    {
+        "id":"P001",
+        "name":"Men Slim Fit Shirt",
+        "category":"Shirt",
+        "gender":"Men",
+        "brand":"Rare Rabbit",
+        "price":1299,
+        "sizes":["S","M","L","XL"],
+        "colors":["Blue","White"],
+        "material":"Cotton",
+        "description":"Breathable slim-fit cotton shirt for casual and office wear",
+        "stock":25,
+        "image_url":"https://via.placeholder.com/150"
+    },
+    {
+        "id":"P002",
+        "name":"Women Floral Summer Dress",
+        "category":"Dress",
+        "gender":"Women",
+        "brand":"StyleHive",
+        "price":1899,
+        "sizes":["S","M","L"],
+        "colors":["Red","Yellow"],
+        "material":"Rayon",
+        "description":"Lightwieght floral dress perfect for summer outings",
+        "stock":18,
+        "image_url":"https://via.placeholder.com/150"
+
+    }
+]
